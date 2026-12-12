@@ -64,7 +64,7 @@ python-slugify==9.2.0
     # via -r requirements.in
 requests==2.34.2
     # via -r requirements.in
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
     # via
     #   -r requirements.in
     #   alembic

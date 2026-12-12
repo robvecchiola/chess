@@ -2,7 +2,7 @@ Flask
 Flask-Session
 Flask-SQLAlchemy
 Flask-Migrate
-SQLAlchemy>=2.1.9
+SQLAlchemy>=2.1.10
 alembic
 python-chess
 PyMySQL
